@@ -4,48 +4,10 @@ PRODID:-//CTvisit Events Calendar//EN
 X-WR-CALNAME:Connecticut Events
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:RUSUNUNGUKO (liberty / independence / freedom)
-DTSTART;VALUE=DATE:20240411
-DTEND;VALUE=DATE:20270626
-DTSTAMP:20261227T171554Z
-UID:34603b5d23c7006d137db55ad880@ctvisit-calendar
-DESCRIPTION:Designer and visual artist Nontsikelelo Mutiti is the assistan
- t professor and director of graduate studies in graphic design at the Yale
-  School of Art. Mutiti’s printed works\, films\, and installations engag
- e with the history and aesthetics of hair braiding in black life. “Ruka
- ” (Shona for “to weave\, braid\, or knit”) brings social binding alo
- ngside physical braiding\; the arrangements of salons\, living rooms\, and
-  porches where hair is braided provide social contexts for her projects.\n
- \nSource: https://ctvisit.com/events/rusununguko-liberty-independence-free
- dom
-LOCATION:The Dome Gallery | Yale Schwarzman Center\, 168 Grove Street\, Ne
- w Haven CT\, 06511
-URL:https://ctvisit.com/events/rusununguko-liberty-independence-freedom
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:America250: THE REAL REVOLUTION
-DTSTART;VALUE=DATE:20260501
-DTEND;VALUE=DATE:20271202
-DTSTAMP:20261227T171554Z
-UID:d496508c04ff23629e29f741202e@ctvisit-calendar
-DESCRIPTION:A mother with sons on opposing side of a life-changing conflic
- t. Enslaved men risking their lives for freedom. A woman posing as a man i
- n the fight for liberty. These are just a few of the people who are explor
- ed in The Real Revolution\, Westport Museum’s 2026 exhibit honoring the 
- 250th anniversary of the founding of the nation. The exhibit delves into t
- he untold stories of the people who lived through the life-changing events
-  of war and nation building. The exhibition includes an interactive playro
- om for kids\, and a tavern room in which special events will be held.\n\nS
- ource: https://ctvisit.com/events/america250-real-revolution
-LOCATION:Westport Museum For History And Culture\, 25 Avery Place\, Westpo
- rt CT\, 06880
-URL:https://ctvisit.com/events/america250-real-revolution
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Norwich Stories of the American Revolution
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20280101
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:c5d13aef0c36e1820a30a1a8eed9@ctvisit-calendar
 DESCRIPTION:Norwich\, Connecticut was a center of Revolutionary activity i
  n Eastern Connecticut. From bands of Sons of Liberty to dedicated soldiers
@@ -62,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:Sharks Exhibition
 DTSTART;VALUE=DATE:20260509
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:e900bdd06c9878548021b8ca7c6d@ctvisit-calendar
 DESCRIPTION:People have been fascinated by sharks for as long as we have e
  xplored the ocean\, and now the Connecticut Science Center is bringing tha
@@ -80,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:Fairfield in 1776: Revolution & Resilience Exhibition
 DTSTART;VALUE=DATE:20260514
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:a01a280969953b149edaf2f5aaf3@ctvisit-calendar
 DESCRIPTION:2026 marks the 250th anniversary of the Declaration of Indepen
  dence. Step into colonial Fairfield and learn what the town was like in th
@@ -96,44 +58,10 @@ URL:https://ctvisit.com/events/fairfield-1776-revolution-resilience-exhibi
  tion
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Exhibit | American Saints & Blesseds
-DTSTART;VALUE=DATE:20260530
-DTEND;VALUE=DATE:20270928
-DTSTAMP:20261227T171554Z
-UID:6dd843ddb452791725e779cb996f@ctvisit-calendar
-DESCRIPTION:Exhibition open Wednesday through Sunday from 10am to 4pm with
-  free parking and admission. As of America’s 250th anniversary\, 14 Cath
- olics have been canonized and 7 beatified who lived or ministered in the U
- nited States or its territories. By the end of 2026\, Archbishop Fulton Sh
- een and the Georgia Martyrs will join the ranks of the beatified. The temp
- orary exhibit American Saints & Blesseds highlights the virtuous lives of 
- these individuals who the Catholic Church recognizes as intercessors and m
- odels of holiness.\n\nSource: https://ctvisit.com/events/exhibit-american-
- saints-blesseds-0
-LOCATION:Blessed Michael McGivney Pilgrimage Center\, 1 State Street\, New
-  Haven CT\, 06511
-URL:https://ctvisit.com/events/exhibit-american-saints-blesseds-0
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Exhibition: AMERICA ABROAD: Art\, Architecture\, and Diplomacy - W
- orks from the FAPE Collection
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
-UID:9dabd8910d7ff90d42ed19a1850f@ctvisit-calendar
-DESCRIPTION:On view July 1 through December 31\, 2026\, at the Onera Found
- ation\, New Canaan\, Connecticut.\n\nSource: https://ctvisit.com/events/ex
- hibition-america-abroad-art-architecture-and-diplomacy-works-fape-collecti
- on
-LOCATION:Onera Foundation\, 63 Park Street\, New Canaan CT\, 06840
-URL:https://ctvisit.com/events/exhibition-america-abroad-art-architecture-
- and-diplomacy-works-fape-collection
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Connecticut's Revolution
 DTSTART;VALUE=DATE:20260704
 DTEND;VALUE=DATE:20270710
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:3c870322b2c192cd3affdf7d2330@ctvisit-calendar
 DESCRIPTION:The Museum of Connecticut History at the Connecticut State Lib
  rary announces a new exhibit commemorating the nation’s 250th anniversar
@@ -143,47 +71,10 @@ LOCATION:Museum of Connecticut History at the Connecticut State Library\,
 URL:https://ctvisit.com/events/connecticuts-revolution
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Open Mic at the Custom House Maritime Museum
-DTSTART;VALUE=DATE:20260726
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T171554Z
-UID:0d87efb1ef8bf41cf100a558adc3@ctvisit-calendar
-DESCRIPTION:Come for the creativity\, stay for the camaraderie. Our monthl
- y Open Mic is all about good vibes and real connection. Hosted by Kenny 'D
- oc' Frasier\, it’s a welcoming space for music\, poetry\, prose\, stand-
- up—or just saying what’s on your mind. This is a laid-back\, live show
-  where anyone can show up and share a few minutes on the mic. Try out new 
- material\, build your confidence\, or just soak in the energy—it’s all
-  fair game. And there are cookies! All ages\, all abilities are welcome.\n
- \nSource: https://ctvisit.com/events/open-mic-custom-house-maritime-museum
-LOCATION:Custom House Maritime Museum\, Custom House Maritime Museum\, 150
-  Bank Street\, New London CT\, 06320
-URL:https://ctvisit.com/events/open-mic-custom-house-maritime-museum
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Alexey von Schlippe: Expressions of Mind and Soul
-DTSTART;VALUE=DATE:20260729
-DTEND;VALUE=DATE:20280101
-DTSTAMP:20261227T171554Z
-UID:d96aa33bef873fce078347129cd7@ctvisit-calendar
-DESCRIPTION:Slater Museum is pleased to present\, "Alexey von Schlippe: Ex
- pressions of Mind and Soul\," opening on July 29! This ongoing exhibition 
- will be the newest addition to the museum's permanent galleries\, showcasi
- ng the works of renowned educator and artist\, Alexey von Schlippe. Von Sc
- hlippe lived in Norwich for many years\, teaching at the Norwich Art Schoo
- l in the 1950s and '60s before being appointed as a Professor at the Unive
- rsity of Connecticut. The Alexey von Schlippe Gallery of Art at UConn Aver
- y Point was named in his honor after his passing in 1988.\n\nSource: https
- ://ctvisit.com/events/alexey-von-schlippe-expressions-mind-and-soul
-LOCATION:Slater Memorial Museum\, 108 Crescent Street\, Norwich CT\, 06360
-URL:https://ctvisit.com/events/alexey-von-schlippe-expressions-mind-and-so
- ul
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fashioning America: 250 Years of Greenwich Style
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:0bf32255b521fb9c49ace966b884@ctvisit-calendar
 DESCRIPTION:Greenwich Historical Society presents the third and final exhi
  bition in the series celebrating America’s 250th—Fashioning America: 2
@@ -203,7 +94,7 @@ BEGIN:VEVENT
 SUMMARY:Grace Farms Tour
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20270530
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:0f6a9dcf314d434372439046c675@ctvisit-calendar
 DESCRIPTION:This comprehensive tour invites a closer look at the architect
  ure of the River building and Barns. Take in 360–degree views of the sur
@@ -221,7 +112,7 @@ SUMMARY:Lockwood-Mathews Mansion Museum to present a new exhibition on ico
  ns in collaboration with CSOPA
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:fdfc478efe8468ca22007ec03477@ctvisit-calendar
 DESCRIPTION:The Evolving Icon The Lockwood-Mathews Mansion Museum\, in col
  laboration with the Connecticut Society of Portrait Artists\, presents The
@@ -238,28 +129,69 @@ URL:https://ctvisit.com/events/lockwood-mathews-mansion-museum-present-new
  -exhibition-icons-collaboration-csopa
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Annie
+SUMMARY:American Stories from Sargent to O'Keeffe: A Partnership with the 
+ Newark Museum of Art
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20271011
+DTSTAMP:20261228T212027Z
+UID:19b60092199f6fca136ac78b7122@ctvisit-calendar
+DESCRIPTION:American Stories from Sargent to O’Keeffe brings forty-five 
+ masterworks of American art to Greenwich and the region through an extraor
+ dinary partnership with The Newark Museum of Art. Newark’s American art 
+ collection ranks among the finest in the nation\, with exceptional holding
+ s spanning from the colonial period and Hudson River School to the present
+  day. Audiences will experience iconic paintings including Georgia O’Kee
+ ffe’s White Flower on Red Earth\, No.\n\nSource: https://ctvisit.com/eve
+ nts/american-stories-sargent-okeeffe-partnership-newark-museum-art
+LOCATION:The Bruce Museum\, 1 Museum Drive\, Greenwich CT\, 06860
+URL:https://ctvisit.com/events/american-stories-sargent-okeeffe-partnershi
+ p-newark-museum-art
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Hepburn Women: A Special Exhibit
 DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T171554Z
-UID:ed2616def2bfcf8b4712bcac14c6@ctvisit-calendar
-DESCRIPTION:Leapin' Lizards! The musical that stole America’s heart come
- s home to celebrate its 50th anniversary on the stage where it all began! 
- With pluck and positivity\, Annie escapes Miss Hannigan’s orphanage in s
- earch of her parents and finds a new family with her lovable mutt Sandy an
- d billionaire Oliver Warbucks. This dazzling new production bursts with jo
- y and timeless songs like “Tomorrow\,” “It’s the Hard Knock Life\,
- ” and “Maybe.” You can bet your bottom dollar—it’s the can’t-m
- iss event of the season!\n\nSource: https://ctvisit.com/events/annie
-LOCATION:The Goodspeed\, 6 Main Street\, East Haddam CT\, 06423
-URL:https://ctvisit.com/events/annie
+DTEND;VALUE=DATE:20270130
+DTSTAMP:20261228T212027Z
+UID:02edc57db2d9a2dc623955b50c6a@ctvisit-calendar
+DESCRIPTION:Katharine Hepburn was not an island\, but was one in a line of
+  unique and powerful women. In this exhibit\, we widen the spotlight to en
+ compass three generations of extraordinary Hepburns: Mrs. Katharine “Kit
+ ” Houghton Hepburn\; Katharine\, Marion\, and Margaret Hepburn\; and Kat
+ harine Houghton. Each one\, shaped by the generations before and after her
+ \, lived out loud and left an impact in her wake. Mothers\, sisters\, acti
+ vists\, librarians\, actors—these are The Hepburn Women. On display thro
+ ugh early 2027 (closing date TBD)\n\nSource: https://ctvisit.com/events/he
+ pburn-women-special-exhibit
+LOCATION:Katharine Hepburn Cultural Arts Center\, 300 Main Street\, Old Sa
+ ybrook CT\, 06475
+URL:https://ctvisit.com/events/hepburn-women-special-exhibit
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exhibit | Menagerie at the Manger: The Creatures of Christmas
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20270208
+DTSTAMP:20261228T212027Z
+UID:070987e81acb3db5e00a20a06b38@ctvisit-calendar
+DESCRIPTION:Exhibition open Wednesday through Sunday from 10am to 4pm with
+  free parking and admission EXCEPT Thursday\, November 26 (Thanksgiving)\;
+  Thursday\, December 24 (Christmas Eve)\, and Friday\, December 25 (Christ
+ mas Day). The Nativity has been depicted by artists all over the world and
+  is often open to interpretation as to who is included. The inclusion of a
+ nimals is a common component of artworks depicting the Nativity\, ranging 
+ from familiar to exotic animals connected to the region of the world where
+  the artist is located.\n\nSource: https://ctvisit.com/events/exhibit-mena
+ gerie-manger-creatures-christmas
+LOCATION:Blessed Michael McGivney Pilgrimage Center\, 1 State Street\, New
+  Haven CT\, 06511
+URL:https://ctvisit.com/events/exhibit-menagerie-manger-creatures-christma
+ s
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Deck the Walls ~ And Celebrate the Holidays at Lyme Art Associatio
  n
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:a6348718676c154ce42be0c3de51@ctvisit-calendar
 DESCRIPTION:As Fall turns into Winter\, the Lyme Art Association (LAA) is 
  celebrating the holidays with art\, music and treats. From November 13 –
@@ -278,7 +210,7 @@ BEGIN:VEVENT
 SUMMARY:Guilford Art Center Holiday Expo 2026
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:6a0ffc99c6116b289bc799ad1c81@ctvisit-calendar
 DESCRIPTION:Guilford Art Center’s Holiday Expo Brings 175+ Artists and M
  akers Together for an Indoor Holiday Market Get a head start on holiday sh
@@ -295,7 +227,7 @@ BEGIN:VEVENT
 SUMMARY:Gallery Holiday Sale
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:9e82c1964c00ab0d283cdb061cec@ctvisit-calendar
 DESCRIPTION:Gallery HOLIDAY SaleDiscover the beauty of handmade art. Start
  ing Sunday\, November 15th 2026Come in any time we're open to see our gall
@@ -309,7 +241,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Tours of the Bush-Holley House
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20270111
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:ceb34ccac023e3e8e7604fe366c7@ctvisit-calendar
 DESCRIPTION:Celebrate the holiday season at the Greenwich Historical Socie
  ty! Visit our newly arranged period rooms and explore the holidays celebra
@@ -325,29 +257,26 @@ LOCATION:Greenwich Historical Society\, 47 Strickland Road\, Cos Cob CT\,
 URL:https://ctvisit.com/events/holiday-tours-bush-holley-house
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Horse Drawn Carriage Rides
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T171554Z
-UID:27644f49292b234aa29c41810150@ctvisit-calendar
-DESCRIPTION:November 20th – December 27th\, 11:00am – 3:00pm. Free Hor
- se Drawn Carriage Rides Beginning the weekend before Thanksgiving (Novembe
- r 20th-22nd)\, the Town of Wethersfield will be partnering with Double M R
- anch Horse Drawn Carriage Rides to deliver free rides in two spectacular l
- ocations in the Town of Wethersfield on Fridays\, Saturdays and Sundays. T
- hese rides will continue through til the New Year on the following dates (
- November 27th-29th\, December 4th-6th\, December 11th-13th\, December 18th
- -20th and December 25th-27th).\n\nSource: https://ctvisit.com/events/horse
- -drawn-carriage-rides
-LOCATION:Main Street & Broad Street Green\, Main Street & Broad Street Gre
- en\, Wethersfield CT\, 06109
-URL:https://ctvisit.com/events/horse-drawn-carriage-rides
+SUMMARY:33rd Train Show at Connecticut River Musem
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20270119
+DTSTAMP:20261228T212027Z
+UID:ab79cca0033cce7658a348132eb9@ctvisit-calendar
+DESCRIPTION:The Connecticut River Museum is bringing a beloved holiday tra
+ dition back for the 33rd year\, transforming its third floor into an impre
+ ssive train show. Each year\, Steve Cryan diligently creates a nearly 30-f
+ oot HO-scale layout inspired by the Connecticut River. The detailed setup 
+ includes multiple running trains\, dozens of buildings\, and numerous boat
+ s.\n\nSource: https://ctvisit.com/events/33rd-train-show-connecticut-river
+ -musem
+LOCATION:Connecticut River Museum\, 67 Main Street\, Essex CT\, 06426
+URL:https://ctvisit.com/events/33rd-train-show-connecticut-river-musem
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mystic Holiday Light Show
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:26512917b9b741aee6a8221311b5@ctvisit-calendar
 DESCRIPTION:Mystic Holiday Light Show returns to Mystic KOA November 20th!
   After 3 years\, the wintery\, drive-thru is still a beloved tradition for
@@ -364,7 +293,7 @@ BEGIN:VEVENT
 SUMMARY:TradeMARK'd Exhibit Grand Opening
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:682130f08a14f9c97749f6197ce0@ctvisit-calendar
 DESCRIPTION:TradeMARK’d explores how Samuel Clemens became Mark Twain\, 
  and how that identity evolved into something much bigger than the man hims
@@ -382,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:6th Annual Lobster Trap Tree
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:300f446692bf673ecc6946ff94b7@ctvisit-calendar
 DESCRIPTION:On Saturday\, November 21\, come join the unveling of the Fift
  h Annual Lobster Trap Tree at the Stonington Town Docks\, sponsored by the
@@ -397,10 +326,27 @@ LOCATION:1 High Street\, Stonington CT\, 06379
 URL:https://ctvisit.com/events/6th-annual-lobster-trap-tree
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:City of Meriden Festival of Silver Lights
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261228T212027Z
+UID:54ed95221916853fd52e9ddaeba7@ctvisit-calendar
+DESCRIPTION:Meriden's 39th Annual Festival of Silver Lights at Hubbard Par
+ k (999 West Main St.)\, featuring over 350\,000 lights and more than 200 i
+ ndividual displays\, is the state's largest\, FREE holiday lighting event.
+  The lights shine brightly every night\, from dusk until dawn\, through Su
+ nday\, January 3\, 2027. And visitors have the option to safely walk the p
+ ark or enjoy this magical holiday creation from the comfort of their vehic
+ le.\n\nSource: https://ctvisit.com/events/city-meriden-festival-silver-lig
+ hts
+LOCATION:Hubbard Park\, 999 West Main St.\, Meriden CT\, 06450-5605
+URL:https://ctvisit.com/events/city-meriden-festival-silver-lights
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hill-Stead + Haworth's = Holidays
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:427688bcde0a40b3bfe4e0d1268c@ctvisit-calendar
 DESCRIPTION:Established in 1905\, Haworth’s Flowers & Gifts\, a full-ser
  vice greenhouse still located on Garden Street in Farmington\, has been se
@@ -414,27 +360,25 @@ LOCATION:Hill-Stead Museum\, 35 Mountain Rd\, Farmington CT\, 06032
 URL:https://ctvisit.com/events/hill-stead-haworths-holidays
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Holiday Market
+SUMMARY:Holiday Magic
 DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
-UID:d0a3a22c1fec7b06516ed3602bf7@ctvisit-calendar
-DESCRIPTION:Grace Farms Holiday Market is a special pop-up featuring a cur
- ated selection of meaningful gifts that give back. Browse art sets\, toys 
- and treats\, cozy mugs\, teas and coffees\, inspiring books\, and Grace Fa
- rms favorites like notecards and memberships. Discover handmade ornaments 
- and embroidered works by Nasreen Sheikh and the Empowerment Collective\, s
- upporting dignified work for women artisans worldwide. Open for a limited 
- time during regular business hours.\n\nSource: https://ctvisit.com/events/
- holiday-market-9
-LOCATION:Grace Farms\, 365 Lukes Wood Road\, New Canaan CT\, 06840
-URL:https://ctvisit.com/events/holiday-market-9
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261228T212027Z
+UID:b44f7f8853420bd163ddd474783e@ctvisit-calendar
+DESCRIPTION:Museum Campus lights up for the holidays with our beloved annu
+ al Holiday Magic celebrations. Enjoy special décor\, including the festiv
+ e palette trees with hundreds of spectacular artist-designed creations\, M
+ iss Florence’s boardinghouse decorated for a 1910 holiday\, holiday gift
+  shopping\, and\, best of all\, Miss Florence’s Teas.\n\nSource: https:/
+ /ctvisit.com/events/holiday-magic-4
+LOCATION:Florence Griswold Museum\, 96 Lyme Street\, Old Lyme CT\, 06371
+URL:https://ctvisit.com/events/holiday-magic-4
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dino Lights Winter Holiday Festival
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:ab2be3ed9c8b94ca5e67699a0f71@ctvisit-calendar
 DESCRIPTION:Dino Lights: The Second Annual Christmas Lights Festival\, a m
  ust-see Winter Holidays event in Montville\, CT\, with light-up dinosaurs 
@@ -449,7 +393,7 @@ BEGIN:VEVENT
 SUMMARY:Winterfest Hartford 2026
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:a8711fdf80f9ec2564e7bb474b54@ctvisit-calendar
 DESCRIPTION:Winterfest Hartford Will Open on Saturday It's almost time for
   free ice skating\, free skate rentals\, and all the magic of Winterfest H
@@ -462,10 +406,26 @@ LOCATION:Bushnell Park\, 60 Elm St.\, Hartford CT\, 06106
 URL:https://ctvisit.com/events/winterfest-hartford-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Taking the Exit Ramp - New Works by Molly Morgan - Dec.12.- Jan.
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261228T212027Z
+UID:603e0f14e3ea6e3e404314831de1@ctvisit-calendar
+DESCRIPTION:Please join us for the Artist Reception Saturday December 12 .
+  4-7 pm or visit any time Thursday - Sunday 11-5 until January 30. 2027 at
+  the Souterrain Gallery of The Wish House Taking the Exit Ramp\n\nSource: 
+ https://ctvisit.com/events/taking-exit-ramp-new-works-molly-morgan-dec12-j
+ an
+LOCATION:The Souterrain Gallery of The Wish House\, 413 Sharon Goshen Turn
+ pike\, West Cornwall CT\, 06796
+URL:https://ctvisit.com/events/taking-exit-ramp-new-works-molly-morgan-dec
+ 12-jan
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Harriet’s Hearth: Holidays at the Stowe House
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:7f093ea44b447d767a999a4918d3@ctvisit-calendar
 DESCRIPTION:Celebrate the holidays at the Stowe Center for Literary Activi
  sm with a special tour called Harriet’s Hearth. As we traverse the Stowe
@@ -481,29 +441,10 @@ LOCATION:Stowe Center for Literary Activism\, 77 Forest St\, Stowe Visitor
 URL:https://ctvisit.com/events/harriets-hearth-holidays-stowe-house
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hidden Fortune in Your Attic or Basement? Bring It In for a FREE a
- ntique appraisal
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20270328
-DTSTAMP:20261227T171554Z
-UID:d742309b53a844ba612e6f13d984@ctvisit-calendar
-DESCRIPTION:Hidden Fortune in Your Attic or Basement? Bring It In – for 
- a FREE antique appraisal That dusty old vase from Grandma's attic? The qui
- rky lamp in the garage? That box of "junk" you keep meaning to donate? You
-  never know—trash or treasure? Bring your antiques\, collectibles\, vint
- age finds\, or mysterious family heirlooms to ANTIQ’S “every” Saturd
- ay 11:00 am to 4:00 pm for our FREE antique appraisal events and we will e
- xamine your items on the spot and tell you: What it is Its history and ori
- gin\n\nSource: https://ctvisit.com/events/antique-appraisal-day-0
-LOCATION:ANTIQ'S LLC\, Hyde Rd. at the corner of New Britain Ave.\, Farmin
- gton CT\, 06032
-URL:https://ctvisit.com/events/antique-appraisal-day-0
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Winter Break Special Hours at Fork+Band Slingshot
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:65de9da4288635477a7719faf0d6@ctvisit-calendar
 DESCRIPTION:Holiday guests are here! Kids are out of school! Get everyone 
  together for an active\, analog adventure during the holiday break! At For
@@ -520,71 +461,113 @@ URL:https://ctvisit.com/events/winter-break-special-hours-forkband-slingsh
  ot
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Live Music with Bernie Gagliardi
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T171554Z
-UID:2a1342fb7565fc00be9c43303bb7@ctvisit-calendar
-DESCRIPTION:Seating is first come first serve! Live music is indoors. No r
- eservations needed.\n\nSource: https://ctvisit.com/events/live-music-berni
- e-gagliardi-13
-LOCATION:Paradise Hills Vineyard and Winery\, 15 Windswept Hill Road\, Wal
- lingford CT\, 06492
-URL:https://ctvisit.com/events/live-music-bernie-gagliardi-13
+SUMMARY:A Musical History of the Ovation Guitar
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261228T212027Z
+UID:87a7ed3f63112ccdde9bf74ce0b9@ctvisit-calendar
+DESCRIPTION:From the time Charles Kaman developed a newly styled guitar wi
+ th a rounded back in 1966\, Ovation Guitars have played a significant role
+  in music history. Charles was an engineer and helicopter builder who foun
+ ded Kaman Corporation\, an aerospace company based in Bloomfield. For many
+  years\, his Ovation guitars were manufactured right here in Connecticut.
+ \n\nSource: https://ctvisit.com/events/musical-history-ovation-guitar
+LOCATION:Prosser Library\, 1 Tunxis Avenue\, Bloomfield CT\, 06002
+URL:https://ctvisit.com/events/musical-history-ovation-guitar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Unforgettable Fire
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-DTSTAMP:20261227T171554Z
-UID:c5330ad8a3a41bf4e69bbcbb10d7@ctvisit-calendar
-DESCRIPTION:U2 Tribute Unforgettable Fire is the USA’s longest running a
- nd most authentic tribute to U2. Born on New Year's Day in 1995\, Unforget
- table Fire is celebrating their 31st ANNIVERSARY this year!The band strive
- s to present a truly authentic U2 experience\, both sonically and visually
- \, doing everything in their power (from wardrobe to lighting) to create t
- he live U2 concert setting for their audiences. The members of UF are also
-  very dedicated fans of U2\, and will not settle for anything less than co
- mplete authenticity.\n\nSource: https://ctvisit.com/events/unforgettable-f
- ire-0
+SUMMARY:Bookbinding Coptic Stitch Workshop
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261228T212027Z
+UID:51135bd3fb8c191fc3f1e321fc0f@ctvisit-calendar
+DESCRIPTION:Join me for a 2-hour workshop on coptic stitch bookbinding. Th
+ e coptic stitch is known for its "exposed spine" aesthetic and its ability
+  to lay completely flat—making it the ultimate choice for sketchbooks\, 
+ journals\, and art books. In this class\, we will learn how to Fold & crea
+ te signatures Create a hole punch template Assemble signatures and covers.
+  No experience necessary/recommended ages 12 and up All supplies are provi
+ ded\n\nSource: https://ctvisit.com/events/bookbinding-coptic-stitch-worksh
+ op-0
+LOCATION:The Bristol Bazaar\, 67 Race Street\, Bristol CT\, 06010
+URL:https://ctvisit.com/events/bookbinding-coptic-stitch-workshop-0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cocoa and Crafts: This is Me
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261228T212027Z
+UID:6f5693e5beedef3839e344944da5@ctvisit-calendar
+DESCRIPTION:If you moved to a new place\, what would you bring? Maybe a sp
+ ecial toy or your favorite photo? Visit the Museum for a reading of *This 
+ is Me: A Story of Who We Are & Where We Came From*\, written by Jamie Lee 
+ Curtis\, while sipping hot cocoa and munching on treats. Then\, decorate y
+ our own tote bag to fill with your favorite items to bring on your next jo
+ urney. To explore stories of immigration throughout history\, explore our 
+ exhibit Drawn Here: Stories from Hartford’s North End. This program is i
+ ncluded with admission and great for children under 10.\n\nSource: https:/
+ /ctvisit.com/events/cocoa-and-crafts-me
+LOCATION:Connecticut Museum of Culture and History\, 1 Elizabeth Street\, 
+ Hartford CT\, 06105
+URL:https://ctvisit.com/events/cocoa-and-crafts-me
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ta An Gheimhreadh Tagtha: Winter Has Come
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261228T212027Z
+UID:fdfd3dae557cb400f9c38fdd172b@ctvisit-calendar
+DESCRIPTION:Since ancient times\, the winter solstice has been observed ar
+ ound the world as a period of rebirth and hope. Archaeological evidence re
+ veals that the winter solstice was commemorated in Ireland thousands of ye
+ ars ago and the solstice and Christmas holiday season continue to be a tim
+ e of reverence and rejoicing in Ireland today. Join lecturer Elizabeth Han
+ nan Kading and musician Richard Franklin Donohue for a lively and engaging
+  exploration of how this festive season has been celebrated in Ireland fro
+ m pre-history into the present.\n\nSource: https://ctvisit.com/events/ta-g
+ heimhreadh-tagtha-winter-has-come
+LOCATION:Sears Gallery\, 108 Crescent Street\, Norwich CT\, 06360
+URL:https://ctvisit.com/events/ta-gheimhreadh-tagtha-winter-has-come
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Side Cars Band
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+DTSTAMP:20261228T212027Z
+UID:986033ea0e883cef244ae32f5d4b@ctvisit-calendar
+DESCRIPTION:A Tribute to the Cars Welcome to The Side Cars Band - The Ulti
+ mate Tribute to The Cars! The Side Cars Band "A Tribute to The Cars" is th
+ e very best tribute to the Cars. The universal standard when considering a
+  Cars Tribute Band.\n\nSource: https://ctvisit.com/events/side-cars-band
 LOCATION:Katharine Hepburn Cultural Arts Center\, 300 Main Street\, Old Sa
  ybrook CT\, 06472
-URL:https://ctvisit.com/events/unforgettable-fire-0
+URL:https://ctvisit.com/events/side-cars-band
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Joe Gatto & Drew Lynch: Wrap It Up Tour
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261227T171554Z
-UID:6e0ea29dc2851e2a7149b50687a6@ctvisit-calendar
-DESCRIPTION:Get ready for a double dose of comedy! Catch Joe Gatto (Imprac
- tical Jokers) & Drew Lynch (America’s Got Talent) in their WRAP IT UP to
- ur. Together these two are serving up an evening of unforgettable laughs.
- \n\nSource: https://ctvisit.com/events/joe-gatto-drew-lynch-wrap-it-tour
-LOCATION:The Oneglia Auditorium\, 68 Main St\, Torrington CT\, 06790
-URL:https://ctvisit.com/events/joe-gatto-drew-lynch-wrap-it-tour
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yule Log Decorating Workshop
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-DTSTAMP:20261227T171554Z
-UID:b91d9cda676e547b6cd8f6e932b9@ctvisit-calendar
-DESCRIPTION:The burning of the yule log comes from Germanic and Norse paga
- n winter traditions and is symbolic of driving away the darkness of the se
- ason and celebrating the return of the sun. Join Rachel to create a mini y
- ule log with natural foraged elements to bring home and burn in your firep
- lace or fire pit this year to welcome in 2027!\n\nSource: https://ctvisit.
- com/events/yule-log-decorating-workshop
-LOCATION:Connecticut Valley Brewing\, 765 Sullivan Avenue\, South Windsor 
- CT\, 06074
-URL:https://ctvisit.com/events/yule-log-decorating-workshop
+SUMMARY:Adam Ezra Group w/ Jeff Kazee
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261228T212027Z
+UID:561829dd6546b4149846903daf64@ctvisit-calendar
+DESCRIPTION:We don’t see many artists building the kind of momentum Adam
+  Ezra Group is generating right now. What has grown over more than two dec
+ ades of relentless grassroots touring has become something far bigger than
+  a typical touring band: a fiercely independent\, fan-powered community th
+ at continues to expand one show at a time. Rooms across the country are se
+ lling out when Adam Ezra Group comes to town\, with longtime fans regularl
+ y traveling across state lines to catch multiple shows\, drawn by the band
+ ’s deep sense of community and the promise that no two nights are ever t
+ he same.\n\nSource: https://ctvisit.com/events/adam-ezra-group-w-jeff-kaze
+ e
+LOCATION:Infinity Music Hall - Hartford\, 32 Front Street\, Hartford CT\, 
+ 06103
+URL:https://ctvisit.com/events/adam-ezra-group-w-jeff-kazee
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Best of Boston Comedy Festival
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:89ff9ec93f6f0be5e43db2f2a6b0@ctvisit-calendar
 DESCRIPTION:Stand-up Comedy Laughs will be abundant as the Best of the Bos
  ton Comedy Festival returns to the Kate. Each year\, the Festival brings i
@@ -596,25 +579,10 @@ LOCATION:Katharine Hepburn Cultural Arts Center\, 300 Main Street\, Old Sa
 URL:https://ctvisit.com/events/best-boston-comedy-festival-11
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Best of Boston Comedy Festival
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
-UID:ec11bc1b94b198f32ca8f0d25a52@ctvisit-calendar
-DESCRIPTION:Stand-up Comedy Laughs will be abundant as the Best of the Bos
- ton Comedy Festival returns to the Kate. Each year\, the Festival brings i
- n the best of the best in a weekend festival in Boston\, and then they sen
- d some of the best down to Old Saybrook to take the stage at the Kate.\n\n
- Source: https://ctvisit.com/events/best-boston-comedy-festival-12
-LOCATION:Katharine Hepburn Cultural Arts Center\, 300 Main Street\, Old Sa
- ybrook CT\, 06472
-URL:https://ctvisit.com/events/best-boston-comedy-festival-12
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NEW YEAR'S EVE - Featuring Crystal Methyd
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:b1abb2d0462d766a78153ce3c314@ctvisit-calendar
 DESCRIPTION:NEW YEAR'S EVE - Featuring Crystal Methyd WINNER of RuPaul's D
  rag Race All Stars 11 Presented By The Chez Est Featuring Performances By:
@@ -626,10 +594,41 @@ LOCATION:Chez Est\, 458 Wethersfield Ave.\, Hartford CT\, 06114
 URL:https://ctvisit.com/events/new-years-eve-featuring-crystal-methyd
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:New Year's Eve Celebration
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261228T212027Z
+UID:7f62f4cbb1b7df2bb5f465d0ec0e@ctvisit-calendar
+DESCRIPTION:Ring in the New Year at Water’s Edge Resort & Spa with an un
+ forgettable evening of dining\, dancing\, and celebration! Enjoy a festive
+  dinner followed by a night of music and dancing as we countdown to midnig
+ ht. Gather your friends\, dress for the occasion\, and celebrate the arriv
+ al of 2027 in a beautiful waterfront setting. 7:00pm – 1:00am Featuring 
+ two live bands\, premium open bar\, and a spectacular four-course wine din
+ ner\n\nSource: https://ctvisit.com/events/new-years-eve-celebration-5
+LOCATION:Water's Edge Resort & Spa\, 1525 Boston Post Road\, Westbrook CT
+ \, 06498
+URL:https://ctvisit.com/events/new-years-eve-celebration-5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year's Eve Celebration with Live Music
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261228T212027Z
+UID:8ce02437193bf3c573f17772907b@ctvisit-calendar
+DESCRIPTION:Join us for our New Year's Eve Celebration Thursday\, December
+  31st at 1741 Pub & Grill! Celebrate the New Year at 1741 Pub & Grill with
+  live music from Dave Goclowski! Come try our delicious New Year's food an
+ d drink specials while he plays from 6 PM - 9 PM.\n\nSource: https://ctvis
+ it.com/events/new-years-eve-celebration-live-music-0
+LOCATION:1741 Pub & Grill\, 72 Lyman Road\, Middlefield CT\, 06455
+URL:https://ctvisit.com/events/new-years-eve-celebration-live-music-0
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:New Year's Eve Dinner & Dance Party
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:0007289374e60599403691eb0fac@ctvisit-calendar
 DESCRIPTION:Ring in the New Year at Water’s Edge Resort & Spa with an un
  forgettable evening of dining\, dancing\, and celebration! Enjoy a festive
@@ -645,7 +644,7 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve Dinner & Dancing
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:b0594ea3c8e9609a4a5baf642b44@ctvisit-calendar
 DESCRIPTION:Dinner 7 pm - DJ 8 pm - Midnight StartersClassic Lobster Bisqu
  eFresh oysters - served two waysGrilled Lamb Chops (2) - cucumber & tomato
@@ -662,7 +661,7 @@ BEGIN:VEVENT
 SUMMARY:Dockside's Annual New Year's Eve Party
 DTSTART:20261231T210000
 DTEND:20261231T230000
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:13212b165c4684611835c60f69bf@ctvisit-calendar
 DESCRIPTION:Ring in the New Year at Dockside Brewery! Join us for a night 
  of great drinks\, dancing\, and music by our DJ as we say goodbye to 2026 
@@ -673,10 +672,31 @@ LOCATION:Dockside Brewery\, 40 Bridgeport Avenue\, Milford CT\, 06460
 URL:https://ctvisit.com/events/docksides-annual-new-years-eve-party
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:New Year's Eve Bash with Wicked Peach at Hilton Mystic\, Mystic Co
+ nnecticut
+DTSTART:20261231T210000
+DTEND:20261231T230000
+DTSTAMP:20261228T212027Z
+UID:d6467b5d93b17c056b58ccd32667@ctvisit-calendar
+DESCRIPTION:Ring in the New Year at Hilton Mystic\, Mystic\, CT featuring 
+ Wicked Peach. Join in the festivities as Wicked Peach\, once again\, takes
+  our stage to usher in 2027! Ticket Price includes: Intimate Concert with 
+ Wicked PeachProsecco Toast at MidnightBreakfast Buffet at MidnightPricing:
+  $50 each EventBrite Fees additional 21+ Event | ID Required\, General Adm
+ ission. Dance Party. Standing Room Only. Cash Bars. Doors Open at 8:45 p.m
+ . | Enter at Main Hotel Entrance or Side Entrance with The IRONS awning.\n
+ \nSource: https://ctvisit.com/events/new-years-eve-bash-wicked-peach-hilto
+ n-mystic-mystic-connecticut-0
+LOCATION:Hilton Mystic\, Hilton Mystic 20 Coogan Boulevard\, Connecticut\,
+  Mystic CT\, 06355
+URL:https://ctvisit.com/events/new-years-eve-bash-wicked-peach-hilton-myst
+ ic-mystic-connecticut-0
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:2027 Annual New Year's Day Auction
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:20b24c7dacff999869bf52b71425@ctvisit-calendar
 DESCRIPTION:Welcome the New Year with an exceptional day of discovery\, el
  egance\, and fine collecting! Nadeau’s Auction Gallery is delighted to i
@@ -687,27 +707,10 @@ LOCATION:Nadeau's Auction Gallery\, 25 Meadow Rd.\, Windsor CT\, 06095
 URL:https://ctvisit.com/events/2027-annual-new-years-day-auction
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:2027 Annual New Year's Day Auction
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-DTSTAMP:20261227T171554Z
-UID:b4e80c4ff1c371ce5e8d0a8d8da8@ctvisit-calendar
-DESCRIPTION:Nadeau’s Auction Gallery is proud to present our Annual New 
- Year’s Day Sale featuring fine jewelry and diamonds\, Sterling silver\, 
- decorative accessories\; fine art and works on paper\, French & Continenta
- l furnishings\, and Oriental rugs and carpets. Bid with us in-person or on
- line! Provenance: Briarcliff Manor Estate\; Property Sold to Benefit the M
- useum of Contemporary Art/CT\; Tarrytown NY Estate\; Manhattan Collector\;
-  Upper East Side Collector.\n\nSource: https://ctvisit.com/events/2027-ann
- ual-new-years-day-auction-0
-LOCATION:Nadeau's Auction Gallery\, 25 Meadow Rd.\, Windsor CT\, 06095
-URL:https://ctvisit.com/events/2027-annual-new-years-day-auction-0
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:29th Annual Chilly Chili Run
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:81e4d3bcef8dafe9396438ec0de9@ctvisit-calendar
 DESCRIPTION:5K Road Race\, Fitness Walk & Chili Brunch 10:30 am Friday\, J
  anuary 1\, 2027 The event is open to all ages! The Showcase for 90yr old L
@@ -722,7 +725,7 @@ BEGIN:VEVENT
 SUMMARY:Latin Night - New Year Celebration
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:305f42f21791f9c4eec585f66a88@ctvisit-calendar
 DESCRIPTION:Come celebrate the start of 2027 with us at Latin Night! Featu
  ring a Midnight Performance By: * Lady Tatiana * Reyna Alize * Chanel Gior
@@ -735,7 +738,7 @@ BEGIN:VEVENT
 SUMMARY:New Year Open House at the Medad Stone Tavern
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:78c377a28421b56d61a1acf6de9b@ctvisit-calendar
 DESCRIPTION:Start the year with a visit to the historic Medad Stone Tavern
  ! Join the Guilford Keeping Society for an afternoon of good company\, a w
@@ -751,7 +754,7 @@ BEGIN:VEVENT
 SUMMARY:Dockside's Annual New Year's Eve Party
 DTSTART:20270101T003000
 DTEND:20270101T023000
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:5376d1eafb063eb782621d995d34@ctvisit-calendar
 DESCRIPTION:Ring in the New Year at Dockside Brewery! Join us for a night 
  of great drinks\, dancing\, and music by our DJ as we say goodbye to 2026 
@@ -762,10 +765,31 @@ LOCATION:Dockside Brewery\, 40 Bridgeport Avenue\, Milford CT\, 06460
 URL:https://ctvisit.com/events/docksides-annual-new-years-eve-party
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:New Year's Eve Bash with Wicked Peach at Hilton Mystic\, Mystic Co
+ nnecticut
+DTSTART:20270101T010000
+DTEND:20270101T030000
+DTSTAMP:20261228T212027Z
+UID:7bf5609aa93adf9d0c331c9f8eab@ctvisit-calendar
+DESCRIPTION:Ring in the New Year at Hilton Mystic\, Mystic\, CT featuring 
+ Wicked Peach. Join in the festivities as Wicked Peach\, once again\, takes
+  our stage to usher in 2027! Ticket Price includes: Intimate Concert with 
+ Wicked PeachProsecco Toast at MidnightBreakfast Buffet at MidnightPricing:
+  $50 each EventBrite Fees additional 21+ Event | ID Required\, General Adm
+ ission. Dance Party. Standing Room Only. Cash Bars. Doors Open at 8:45 p.m
+ . | Enter at Main Hotel Entrance or Side Entrance with The IRONS awning.\n
+ \nSource: https://ctvisit.com/events/new-years-eve-bash-wicked-peach-hilto
+ n-mystic-mystic-connecticut-0
+LOCATION:Hilton Mystic\, Hilton Mystic 20 Coogan Boulevard\, Connecticut\,
+  Mystic CT\, 06355
+URL:https://ctvisit.com/events/new-years-eve-bash-wicked-peach-hilton-myst
+ ic-mystic-connecticut-0
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:A Winter Evening with Spirit
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:8fe10726120283689a7bd97a01ef@ctvisit-calendar
 DESCRIPTION:Sometimes it’s the smallest thing that brings someone we lov
  e to mind over the holidays. We pull out a recipe in their handwriting\, h
@@ -779,7 +803,7 @@ BEGIN:VEVENT
 SUMMARY:All-Inclusive Vineyard Tours from Mystic\, Connecticut
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20280101
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:882ad3a405d64c1c8b4e3b40c918@ctvisit-calendar
 DESCRIPTION:Visit three beautiful southeastern Connecticut vineyards in on
  e unforgettable day. If you're visiting Mystic\, Connecticut and want to e
@@ -795,7 +819,7 @@ BEGIN:VEVENT
 SUMMARY:Live Music with Gemsong Productions
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:2381e352eab4630ac3f05fc9f163@ctvisit-calendar
 DESCRIPTION:Seating is first come first serve! Live music is indoors. No r
  eservations needed.\n\nSource: https://ctvisit.com/events/live-music-gemso
@@ -808,7 +832,7 @@ BEGIN:VEVENT
 SUMMARY:The Misanthrope with Sandra Oh
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:2813f46a5d91438ddda701e5eba2@ctvisit-calendar
 DESCRIPTION:The Misanthrope by Martin Crimp after Molièredirected by Indh
  u Rubasingham\n\nSource: https://ctvisit.com/events/misanthrope-sandra-oh
@@ -817,10 +841,24 @@ LOCATION:Katharine Hepburn Cultural Arts Center\, 300 Main Street\, Old Sa
 URL:https://ctvisit.com/events/misanthrope-sandra-oh
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Live Music with Myke Ross
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+DTSTAMP:20261228T212027Z
+UID:9b22e98a0dda9e0c0c9d062f3a35@ctvisit-calendar
+DESCRIPTION:Come on over and join us at Paradise Hills Vineyard for some l
+ ive music. Seating is first come first serve! Live music is indoors. No re
+ servations needed.\n\nSource: https://ctvisit.com/events/live-music-myke-r
+ oss-15
+LOCATION:Paradise Hills Vineyard and Winery\, 15 Windswept Hill Road\, Wal
+ lingford CT\, 06492
+URL:https://ctvisit.com/events/live-music-myke-ross-15
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Water For Elephants
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:e9005be501cddf119b24eb5733d1@ctvisit-calendar
 DESCRIPTION:“Many wonders await audiences in this gorgeously imaginative
   Broadway musical.” - The New York Times The critically acclaimed\, best
@@ -837,7 +875,7 @@ BEGIN:VEVENT
 SUMMARY:WüF - The Onesie Ball
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:6cb979e5ef453c6d5c73ca734eac@ctvisit-calendar
 DESCRIPTION:The largest Men's dance party & social in central CT! A night 
  of smiles\, dancing and masculine camaraderie you DON'T want to miss! Feat
@@ -854,7 +892,7 @@ BEGIN:VEVENT
 SUMMARY:Barnum Festival Hockey Night
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:3690b0abe897c0ce17f9d3176e1d@ctvisit-calendar
 DESCRIPTION:January 9\, 2027\, we are bringing the festival to the ice! Jo
  in us as Sacred Heart University takes on the Air Force\, and then stay af
@@ -871,7 +909,7 @@ BEGIN:VEVENT
 SUMMARY:Yoga and Movement with Pilin Anice
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:886abca35d93ca01a246e8b10cc4@ctvisit-calendar
 DESCRIPTION:Experience movement and music in the light-filled Court with r
  enowned mindfulness and wellness expert\, Pilin Anice. This invigorating c
@@ -886,10 +924,28 @@ LOCATION:Grace Farms\, Grace Farms\, 365 Lukes Wood Road\, New Canaan CT\,
 URL:https://ctvisit.com/events/yoga-and-movement-pilin-anice-17
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Harriet Beecher Stowe | Performance Series
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DTSTAMP:20261228T212027Z
+UID:9fa9228d5e1897c7729036f6742a@ctvisit-calendar
+DESCRIPTION:History takes center stage in Thames River Heritage Park’s s
+ ix-part performance series\, History Comes Alive in the Park. Through enga
+ ging reenactments\, lively debates\, music\, and storytelling\, talented p
+ erformers will bring historical figures and events to life\, offering audi
+ ences a unique opportunity to experience history beyond the pages of a tex
+ tbook. “Aunt Hattie’s House” is written and performed by Emma Palzer
+ e-Rae. This solo play looks at what compelled Harriet Beecher Stowe to pen
+  Uncle Tom’s Cabin.\n\nSource: https://ctvisit.com/events/harriet-beeche
+ r-stowe-performance-series
+LOCATION:Lyman Allyn Art Museum\, 625 Williams St\, New London CT\, 06320
+URL:https://ctvisit.com/events/harriet-beecher-stowe-performance-series
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:DateNight Downtown: Speaking with Spirit
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:808307a79b7de199af564e38be58@ctvisit-calendar
 DESCRIPTION:Curious about what lies beyond? Experience an evening of laugh
  ter\, compassion\, and unexpected connections. Known for her bold\, refres
@@ -904,10 +960,28 @@ LOCATION:WORK_SPACE Manchester\, 903 Main Street\, Manchester CT\, 06040
 URL:https://ctvisit.com/events/datenight-downtown-speaking-spirit
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Electra America
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261228T212027Z
+UID:9755e77e9390660b7c86ee42eab2@ctvisit-calendar
+DESCRIPTION:Agamemnon is dead\, and the House of Atreus is now home to thr
+ ee generations of women. As Clytemnestra prepares for a vow ceremony with 
+ her new Evangelical husband Aegisthus\, she has her hands full with her ag
+ ing mother\, two grown daughters\, and an infant. Electra\, still grieving
+  the loss of her father\, is suspicious of her mother’s motives and will
+  stop at nothing to halt the proceedings. Electra America is a darkly comi
+ c\, propulsive\, and haunting new play that reimagines the ancient Greek t
+ ragedy as an edge-of-your-seat thriller for the 21st Century.\n\nSource: h
+ ttps://ctvisit.com/events/electra-america
+LOCATION:Yale Repertory Theatre\, 1120 Chapel St\, New Haven CT\, 06511
+URL:https://ctvisit.com/events/electra-america
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Reflections in Focus: Ming Smith
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:1be94783ef995ddd9b79d10a9de8@ctvisit-calendar
 DESCRIPTION:Reflections in Focus is a four-part mindfulness and gallery-ob
  servation series inviting participants to encounter Ming Smith’s photogr
@@ -924,7 +998,7 @@ SUMMARY:Grand Tasting Day One as part of Sun Wine & Food Fest at Mohegan S
  un
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:5a65776955a80e317388e7670e9e@ctvisit-calendar
 DESCRIPTION:7:00pm - 10:00pm | Earth Expo & Convention Center Be among the
   first to explore the bold flavors and standout selections of Sun Wine & F
@@ -941,7 +1015,7 @@ BEGIN:VEVENT
 SUMMARY:Essex Ed Parade
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:ee2949aadf21c349b9762bc94e3b@ctvisit-calendar
 DESCRIPTION:Join us at 2:00 PM for one of Essex's most unique and beloved 
  traditions! Celebrate Groundhog Day in the heart of historic Essex Village
@@ -957,7 +1031,7 @@ BEGIN:VEVENT
 SUMMARY:Open Day at New Pond Farm Education Center
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:30a0b443ce659b532c6f91d9610e@ctvisit-calendar
 DESCRIPTION:Come learn more about New Pond Farm Education Center and all i
  t has to offer – the stunning landscape\, the fascinating history\, the 
@@ -977,7 +1051,7 @@ SUMMARY:Birding by Boat with Project Oceanology & Denison Pequotsepos Natu
  re Center
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:c6f313af5848c21a33d9062d97a7@ctvisit-calendar
 DESCRIPTION:Join Project Oceanology and Denison Pequotsepos Nature Center 
  for a winter birding adventure! Begin with a meet-and-greet with a live bi
@@ -996,7 +1070,7 @@ BEGIN:VEVENT
 SUMMARY:Garden Planning & Seed Starting Workshop
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:4b0c552f1d47630406db6f4a0990@ctvisit-calendar
 DESCRIPTION:Learn the basics of garden planning as you create a visual pla
  n for your garden\, and sow some seeds. Guidance will be provided on flowe
@@ -1014,7 +1088,7 @@ BEGIN:VEVENT
 SUMMARY:Seal Watch Cruise with Project Oceanology
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:78b8916aa3a645c1e7666f1e323e@ctvisit-calendar
 DESCRIPTION:Join us for a guided seal-watching experience on Long Island a
  nd Fishers Island Sounds! Your program begins with an interactive slide pr
@@ -1032,7 +1106,7 @@ BEGIN:VEVENT
 SUMMARY:NAPA Auto Parts Opening Day 2027
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
-DTSTAMP:20261227T171554Z
+DTSTAMP:20261228T212027Z
 UID:77dc8c5ceb7a8b52e775c3bcd01e@ctvisit-calendar
 DESCRIPTION:NAPA Auto Parts Opening Day kicks off the 2027 season on Satur
  day\, April 24. The Granite State Pro Stock Series headlines with a 75-lap
